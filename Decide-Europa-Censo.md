@@ -5,10 +5,13 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 # Índice
 1. Inicializando el entorno y el proyecto
 2. Ejecutando Decide y funcionamiento
-3. Gestión de conflictos
-4. Gestión de nuevas funcionalidades
-5. Metodología de trabajo
-6. Diario de equipo
+3. Preparando el entorno para desarrollar la aplicación
+4. Gestión de conflictos
+5. Gestión de nuevas funcionalidades
+6. Gestión de issues
+7. Gestión de commits
+8. Metodología de trabajo
+9. Diario de equipo
 
 # 1. Inicializando el entorno y el proyecto
 Nosotros trabajamos con un entorno aislado para minimizar posibles trabas con el sistema operativo de cada uno. Nuestro entorno es una máquina virtual de Ubuntu v18.04 que puede ejecutarse con el programa Open-Source: Oracle VM VirtualBox.
@@ -32,7 +35,10 @@ python3 manage.py runserver
 Para aprender el funcionamiento de Decide se pueden seguir los pasos de:
 https://github.com/wadobo/decide/wiki/Como-funciona-Decide
 
-# 3. Gestión de conflictos
-# 4. Gestión de nuevas funcionalidades
-# 5. Metodología de trabajo
-# 6. Diario de equipo
+# 3. Preparando el entorno para desarrollar la aplicación
+# 4. Gestión de conflictos
+# 5. Gestión de nuevas funcionalidades
+# 6. Gestión de issues
+# 7. Gestión de commits
+# 8. Metodología de trabajo
+# 9. Diario de equipo
