@@ -21,14 +21,16 @@ Nosotros trabajamos con un entorno aislado para minimizar posibles trabas con el
   * Credenciales para el admin de la aplicacion es root: 'asd'
 
 # 2. Ejecutando Decide y funcionamiento
-Para poner en marcha Decide en la maquina tan sólo debes abrir un terminal y ejecutar
-
+Para poner en marcha Decide en la maquina tan sólo debes abrir un terminal y ejecutar:
 ```
 sudo su root
 asd
 cd decideEuropa-censo/decide
 python3 manage.py runserver
 ```
+
+Para aprender el funcionamiento de Decide se pueden seguir los pasos de:
+https://github.com/wadobo/decide/wiki/Como-funciona-Decide
 
 # 3. Gestión de conflictos
 # 4. Gestión de nuevas funcionalidades
