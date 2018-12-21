@@ -41,6 +41,12 @@ Abriendo la aplicación Liclipse, tan sólo tienes que importar un nuevo proyect
 # 4. Gestión de conflictos
 # 5. Gestión de nuevas funcionalidades
 # 6. Gestión de issues
+__Formato__
+abc...
+__¿Quién?__
+abc...
+__¿Cuando?__
+abc...
 # 7. Gestión de commits
 # 8. Metodología de trabajo
 # 9. Diario de equipo
