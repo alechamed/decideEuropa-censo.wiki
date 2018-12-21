@@ -36,6 +36,8 @@ Para aprender el funcionamiento de Decide se pueden seguir los pasos de:
 https://github.com/wadobo/decide/wiki/Como-funciona-Decide
 
 # 3. Preparando el entorno para desarrollar la aplicación
+Abriendo la aplicación Liclipse, tan sólo tienes que importar un nuevo proyecto desde este Github usando la rama específica de la funcionalidad que vayas a implementar.
+
 # 4. Gestión de conflictos
 # 5. Gestión de nuevas funcionalidades
 # 6. Gestión de issues
