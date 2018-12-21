@@ -1,6 +1,9 @@
+
+***
+
 Decide Europa Censo 2018 ®
 
-Componentes:
+Componentes
 * Guillermo Casal Caro
 * Francisco Javier Ordóñez Medina
 * Alejandro Chaves Medina
