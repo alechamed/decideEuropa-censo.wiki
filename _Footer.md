@@ -1,6 +1,4 @@
-
-***
-Decide Europa Censo 2018 ®
+## Decide Europa Censo 2018 ®
 
 Componentes
 * Guillermo Casal Caro
