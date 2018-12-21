@@ -1,5 +1,5 @@
 ## Decide Europa Censo 2018 ®
-### Para Evolución y Gestión de la Configuración (Universidad de Sevilla)
+### Evolución y Gestión de la Configuración (Universidad de Sevilla)
 
 Componentes
 * Guillermo Casal Caro
