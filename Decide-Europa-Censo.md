@@ -4,7 +4,7 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 
 # Índice
 1. Inicializando el entorno y el proyecto
-2. Ejecutando Decide
+2. Ejecutando Decide y funcionamiento
 3. Gestión de conflictos
 4. Gestión de nuevas funcionalidades
 5. Metodología de trabajo
@@ -20,7 +20,16 @@ Nosotros trabajamos con un entorno aislado para minimizar posibles trabas con el
   * Credenciales para Postgresql es decide: 'decide'.
   * Credenciales para el admin de la aplicacion es root: 'asd'
 
-# 2. Ejecutando Decide
+# 2. Ejecutando Decide y funcionamiento
+Para poner en marcha Decide en la maquina tan sólo debes abrir un terminal y ejecutar
+
+```
+sudo su root
+asd
+cd decideEuropa-censo/decide
+python3 manage.py runserver
+```
+
 # 3. Gestión de conflictos
 # 4. Gestión de nuevas funcionalidades
 # 5. Metodología de trabajo
