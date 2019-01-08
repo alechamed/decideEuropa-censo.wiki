@@ -3,7 +3,7 @@ Bienvenid@ a la wiki de decideEuropa-censo!
 Aquí estará toda nuestra política de trabajo y como empezar a trabajar con nosotros.
 
 # Índice
-1. Datos del equipo y el proyecto
+0. Datos del equipo y el proyecto
 0. Inicializando el entorno y el proyecto
 0. Ejecutando Decide y funcionamiento
 0. Preparando el entorno para desarrollar la aplicación
