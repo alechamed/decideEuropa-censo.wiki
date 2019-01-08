@@ -105,7 +105,7 @@ Abriendo la aplicación Liclipse, tan sólo tienes que importar un nuevo proyect
 
 
 
-# 1. Inicializando el entorno y el proyecto
+Inicializando el entorno y el proyecto
 Nosotros trabajamos con un entorno aislado para minimizar posibles trabas con el sistema operativo de cada uno. Nuestro entorno es una máquina virtual de Ubuntu v18.04 que puede ejecutarse con el programa Open-Source: Oracle VM VirtualBox.
 
 * Descargar e instalar  VirtualBox: https://www.virtualbox.org/wiki/Downloads
@@ -115,7 +115,7 @@ Nosotros trabajamos con un entorno aislado para minimizar posibles trabas con el
   * Credenciales para Postgresql es decide: 'decide'.
   * Credenciales para el admin de la aplicacion es root: 'asd'
 
-# 2. Ejecutando Decide y funcionamiento
+Ejecutando Decide y funcionamiento
 Para poner en marcha Decide en la maquina tan sólo debes abrir un terminal y ejecutar:
 ```
 sudo su root
@@ -127,12 +127,12 @@ python3 manage.py runserver
 Para aprender el funcionamiento de Decide se pueden seguir los pasos de:
 https://github.com/wadobo/decide/wiki/Como-funciona-Decide
 
-# 3. Preparando el entorno para desarrollar la aplicación
+Preparando el entorno para desarrollar la aplicación
 Abriendo la aplicación Liclipse, tan sólo tienes que importar un nuevo proyecto desde este Github usando la rama específica de la funcionalidad que vayas a implementar.
 
-# 4. Gestión de conflictos
-# 5. Gestión de nuevas funcionalidades
-# 6. Gestión de issues
+Gestión de conflictos
+Gestión de nuevas funcionalidades
+Gestión de issues
 __Formato__
 
 abc...
@@ -145,6 +145,6 @@ __¿Cuando?__
 
 abc...
 
-# 7. Gestión de commits
-# 8. Metodología de trabajo
-# 9. Diario de equipo
+Gestión de commits
+Metodología de trabajo
+Diario de equipo
