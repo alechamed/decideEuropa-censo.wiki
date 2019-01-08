@@ -88,27 +88,28 @@ Cuando se cree una incidencia interna, el miembro del grupo deberá añadir:
 * Descripción: en ella se desarrollará más el motivo de la incidencia.
 * Se asignará a un miembro del grupo encargada para resolverla.
 * Se hará uso de las etiquetas, pudiendo pasar por varios estados intermedios hasta su cierre en función de:
-** Temática
-	Documentation
-	Database
-	Code
-	Investigation
-o	Prioridad
-	Critical
-	High
-	Medium
-	Low
-o	Estado
-	New
-	Accepted (sólo para cambios)
-	Started
-	Fixed
-	Verified
-	Duplicate(cambios y bugs)
-	Wontfix (cambios y bugs)
-o	Tipo
-	Enhancement
-	Bug
+    * Temática
+        * Documentation
+        * Database
+        * Code
+        * Investigation
+    * Prioridad
+        * Critical
+        * High
+        * Medium
+        * Low
+    * Estado
+        * New
+        * Accepted (sólo para cambios)
+        * Started
+        * Fixed
+        * Verified
+        * Duplicate(cambios y bugs)
+        * Wontfix (cambios y bugs)
+    * Tipo
+        * Enhancement
+        * Bug
+
 Cada Issue será situado en un proyecto interno al repositorio, siendo actualizado entre las distintas fases según corresponda a su avance. Las fases son:
 •	TO DO
 •	En progreso
