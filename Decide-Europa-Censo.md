@@ -66,7 +66,7 @@ Se ha trabajado con un entorno aislado para minimizar posibles trabas con el sis
   * Credenciales para Postgresql es decide: 'decide'.
   * Credenciales para el admin de la aplicacion es root: 'asd'
 
-# 2. Ejecutando Decide y funcionamiento
+## 6.1. Ejecutando Decide y funcionamiento
 Para poner en marcha Decide en la maquina tan sólo debes abrir un terminal y ejecutar:
 ```
 sudo su root
@@ -78,10 +78,56 @@ python3 manage.py runserver
 Para aprender el funcionamiento de Decide se pueden seguir los pasos de:
 https://github.com/wadobo/decide/wiki/Como-funciona-Decide
 
-# 3. Preparando el entorno para desarrollar la aplicación
+## 6.2. Preparando el entorno para desarrollar la aplicación
 Abriendo la aplicación Liclipse, tan sólo tienes que importar un nuevo proyecto desde este Github usando la rama específica de la funcionalidad que vayas a implementar.
 
 # 7. Gestión de incidencias
+Para la gestión de incidencias de nuestro proyecto vamos a utilizar la herramienta de gestión de incidencias que nos ofrece GitHub (Issues), ya que también va a ser nuestro gestor de código y nos resultará más cómodo de utilizar, además podemos visualizar en qué commit se solucionó cada incidencia añadiendo a la descripción del commit el número de la incidencia que se soluciona.
+Cuando se cree una incidencia interna, el miembro del grupo deberá añadir:
+* Título: lo más descriptivo posible.
+* Descripción: en ella se desarrollará más el motivo de la incidencia.
+* Se asignará a un miembro del grupo encargada para resolverla.
+* Se hará uso de las etiquetas, pudiendo pasar por varios estados intermedios hasta su cierre en función de:
+** Temática
+	Documentation
+	Database
+	Code
+	Investigation
+o	Prioridad
+	Critical
+	High
+	Medium
+	Low
+o	Estado
+	New
+	Accepted (sólo para cambios)
+	Started
+	Fixed
+	Verified
+	Duplicate(cambios y bugs)
+	Wontfix (cambios y bugs)
+o	Tipo
+	Enhancement
+	Bug
+Cada Issue será situado en un proyecto interno al repositorio, siendo actualizado entre las distintas fases según corresponda a su avance. Las fases son:
+•	TO DO
+•	En progreso
+•	En espera/ con problemas
+•	En revisión
+•	Hecho
+
+Todos los miembros podrán abrir una issue cuando vean un error, quieran añadir una nueva funcionalidad o una mejora, y su estado por defecto será New. Si la issue hace referencia a algún problema y se conoce quién es el responsable se asignará a ese responsable automáticamente, y en la descripción de la issue se mencionará al responsable mediante @usuario.
+ Si no hay responsable se queda sin asignar, se hace una mención a todos los miembros y se llega a un consenso. Una vez consensuado, se asigna.
+Una vez que una issue esté asignada, si esa persona no la puede resolver se le asignará a otra persona. Si esta última persona tampoco la puede resolver, el equipo evaluará qué hacer con la issue.
+Una vez que la issue haya sido solventada por la persona asignada será revisada al menos por otras dos personas distintas para que el cambio sea aceptado.
+Una issue se aceptará después de evaluar  el responsable esté asignado, que tenga temática, tipo y la prioridad. De esto se encargará Julián López Jiménez como mínimo.
+Una vez marcada como Accepted, vemos si hay alguna otra duplicada.
+Se marcará como Started una vez que el que la tenga asignada la empiece a trabajar.
+Se marcará como Fixed cuando el que tenga esa issue asignada la haya probado y considere resuelto el problema. Entonces, en el Project se cambiará de la columna 'En progreso' a 'Revisión'. En 'To Do' van a es estar las issues marcadas como New y Accepted. En  'En progreso' ó en 'En espera/con problemas' van a estar las marcadas como Started.
+Cuando una issue pase a estado Fixed se reasignará a otro compañero para que la revise. Una vez asignada esta issue pasará a la columna En revisión.
+Las issues marcadas como Wontfixed se quedarán en la columna de 'En espera/con problemas'. Lo marcará así la segunda que persona que no pueda resolver el problema, y lo pasará a la columna hecho.
+Una vez revisada la issue se pasará al estado Verified y a la columna Hecho.
+
 
 # 8. Gestión de depuración
 
