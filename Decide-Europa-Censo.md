@@ -111,24 +111,35 @@ Cuando se cree una incidencia interna, el miembro del grupo deberá añadir:
         * Bug
 
 Cada Issue será situado en un proyecto interno al repositorio, siendo actualizado entre las distintas fases según corresponda a su avance. Las fases son:
-•	TO DO
-•	En progreso
-•	En espera/ con problemas
-•	En revisión
-•	Hecho
+* TAL TAL TAL
+* En progreso
+* En espera/ con problemas
+* En revisión
+* Hecho
 
 Todos los miembros podrán abrir una issue cuando vean un error, quieran añadir una nueva funcionalidad o una mejora, y su estado por defecto será New. Si la issue hace referencia a algún problema y se conoce quién es el responsable se asignará a ese responsable automáticamente, y en la descripción de la issue se mencionará al responsable mediante @usuario.
- Si no hay responsable se queda sin asignar, se hace una mención a todos los miembros y se llega a un consenso. Una vez consensuado, se asigna.
-Una vez que una issue esté asignada, si esa persona no la puede resolver se le asignará a otra persona. Si esta última persona tampoco la puede resolver, el equipo evaluará qué hacer con la issue.
-Una vez que la issue haya sido solventada por la persona asignada será revisada al menos por otras dos personas distintas para que el cambio sea aceptado.
-Una issue se aceptará después de evaluar  el responsable esté asignado, que tenga temática, tipo y la prioridad. De esto se encargará Julián López Jiménez como mínimo.
-Una vez marcada como Accepted, vemos si hay alguna otra duplicada.
-Se marcará como Started una vez que el que la tenga asignada la empiece a trabajar.
-Se marcará como Fixed cuando el que tenga esa issue asignada la haya probado y considere resuelto el problema. Entonces, en el Project se cambiará de la columna 'En progreso' a 'Revisión'. En 'To Do' van a es estar las issues marcadas como New y Accepted. En  'En progreso' ó en 'En espera/con problemas' van a estar las marcadas como Started.
-Cuando una issue pase a estado Fixed se reasignará a otro compañero para que la revise. Una vez asignada esta issue pasará a la columna En revisión.
-Las issues marcadas como Wontfixed se quedarán en la columna de 'En espera/con problemas'. Lo marcará así la segunda que persona que no pueda resolver el problema, y lo pasará a la columna hecho.
-Una vez revisada la issue se pasará al estado Verified y a la columna Hecho.
 
+Si no hay responsable se queda sin asignar, se hace una mención a todos los miembros y se llega a un consenso. Una vez consensuado, se asigna./
+
+Una vez que una issue esté asignada, si esa persona no la puede resolver se le asignará a otra persona. Si esta última persona tampoco la puede resolver, el equipo evaluará qué hacer con la issue.
+
+Una vez que la issue haya sido solventada por la persona asignada será revisada al menos por otras dos personas distintas para que el cambio sea aceptado.
+
+Una issue se aceptará después de evaluar  el responsable esté asignado, que tenga temática, tipo y la prioridad. De esto se encargará Julián López Jiménez como mínimo.
+
+Una vez marcada como Accepted, vemos si hay alguna otra duplicada.
+
+Se marcará como Started una vez que el que la tenga asignada la empiece a trabajar.
+
+Se marcará como Fixed cuando el que tenga esa issue asignada la haya probado y considere resuelto el problema. 
+
+Entonces, en el Project se cambiará de la columna 'En progreso' a 'Revisión'. En 'To Do' van a es estar las issues marcadas como New y Accepted. En  'En progreso' ó en 'En espera/con problemas' van a estar las marcadas como Started.
+
+Cuando una issue pase a estado Fixed se reasignará a otro compañero para que la revise. Una vez asignada esta issue pasará a la columna En revisión.
+
+Las issues marcadas como Wontfixed se quedarán en la columna de 'En espera/con problemas'. Lo marcará así la segunda que persona que no pueda resolver el problema, y lo pasará a la columna hecho.
+
+Una vez revisada la issue se pasará al estado Verified y a la columna Hecho.
 
 # 8. Gestión de depuración
 
