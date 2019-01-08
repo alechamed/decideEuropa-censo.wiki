@@ -4,15 +4,19 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 
 # Índice
 1. Datos del equipo y el proyecto
-0. Inicializando el entorno y el proyecto
-0. Ejecutando Decide y funcionamiento
-0. Preparando el entorno para desarrollar la aplicación
-0. Gestión de conflictos
-0. Gestión de nuevas funcionalidades
-0. Gestión de issues
-0. Gestión de commits
-0. Metodología de trabajo
-0. Diario de equipo
+0. Resumen
+0. Introducción y contexto
+0. Descripción del sistema
+0. Planificación del proyecto
+0. Entorno de desarrollo
+0. Gestión de incidencias
+0. Gestión de depuración
+0. Gestión del código fuente
+0. Gestión de la construcción e integración continua
+0. Gestión de liberaciones, despliegue y entregas
+0. Mapa de herramientas
+0. Ejercicio de propuesta de cambio
+0. Conclusiones y trabajo futuro
 
 # 1. Decide-Europa-Censo
 
