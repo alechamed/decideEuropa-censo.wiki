@@ -27,7 +27,7 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 ## 1.3 Miembros del grupo:
 * Casal Caro, Guillermo: 5
 * Chaves Medina, Alejandro: 5
-* López Jiménez, Julián: 4
+* López Jiménez, Julián: 5
 * Ordóñez Medina, Francisco Javier: 5
 * Torres Mateo, Jesús: 5
 * Vidal Pérez, Antonio: 5
@@ -36,10 +36,10 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 * TAL TAL TAL
 
 # 2. Resumen
-El trabajo realizado en Decide Europa Censo es la gestión del censo, que es básicamente la gente que puede votar en una votación a través de la aplicación. Dos de las mejoras que se han implementado es la importación y exportación de censo a través de hojas de cálculo, ya que el método original era bastante burdo (se debían meter uno a uno en un formulario). Con esta solución se podrá gestionar cualquier volumen de censo rápidamente.
+El trabajo realizado en Decide Europa Censo es la gestión del censo, que es básicamente la gente que puede votar en una votación a través de la aplicación. Dos de las mejoras que se han implementado es la importación y exportación de censo a través de hojas de cálculo, ya que el método original era bastante burdo (se debían meter uno a uno en un formulario). Con esta solución se podrá gestionar cualquier volumen de censo rápidamente. Otra mejora es un sistema de filtrado que se hace para los usuarios.
 
 # 3. Introducción y contexto
-Como ya se ha dicho el proyecto elegido es el Censo de Decide.
+Como previamente ha sido comunicado, el proyecto elegido ha sido la parte de Censo de Decide. El contexto en el que se desarrolla dicho proyecto es sobre una máquina virtual con Ubuntu instalada en los ordenadores de todos los miembros. Más adelante se explicará todo lo necesario sobre dicha máquina virtual.
 
 # 4. Descripción del sistema
 El sistema funciona a través de DJango en una base de datos PostgreSQL. El código está almacenado en Github en un fork de la aplicación original. Hemos desarrollado una metodología de trabajo en Github que se describirá en subsiguientes apartados. En nuestro caso trabajamos en una maquina virtual de Ubuntu que ya tiene preintalado todo lo necesario para empezar.
@@ -51,7 +51,7 @@ Los cambios explícitos que se han desarrollado para la aplicación son:
 # 5. Planificación del proyecto
 La distribución de las tareas realizadas por cada miembro del grupo para los cambios descritos anteriormente son:
 
-* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, TAL TAL TAL lo revisó y lo marcó como HECHO. Las pruebas unitarias las hizo TAL TAL TAL.
+* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, TAL TAL TAL lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó e implementó el código y las vistas, TAL TAL TAL lo revisó y lo marcó como HECHO. La pruebas unitarias las hizo TAL TAL TAL.
 
 ## 5.1 Diario del grupo
 TAL TAL TAL Poner reuniones que se han tenido
@@ -111,7 +111,6 @@ Cuando se cree una incidencia interna, el miembro del grupo deberá añadir:
         * Bug
 
 Cada Issue será situado en un proyecto interno al repositorio, siendo actualizado entre las distintas fases según corresponda a su avance. Las fases son:
-* TAL TAL TAL
 * En progreso
 * En espera/ con problemas
 * En revisión
