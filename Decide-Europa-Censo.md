@@ -146,7 +146,7 @@ Una vez revisada la issue se pasará al estado Verified y a la columna Hecho.
 Para la gestión del código fuente se ha hecho uso de Git y GitHub de la siguiente forma:
 * Formato de Commits: Se realizarán commits cuando se aporte algún contenido al proyecto, referente a una Issue. Los commits tendrán la esta forma:
 
-    <Tipo>:<Título del commit>
+    < Tipo>:<Título del commit>
     
     <Cuerpo del commit>
 
