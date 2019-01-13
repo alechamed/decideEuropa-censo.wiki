@@ -148,9 +148,9 @@ Para la gestión del código fuente se ha hecho uso de Git y GitHub de la siguie
 
     < Tipo >:<Título del commit>
     
-    <Cuerpo del commit>
+    < Cuerpo del commit >
 
-    <Pie del commit>
+    < Pie del commit >
 
 * Tipo: Puede tomar los siguientes valores:
     * New
@@ -159,7 +159,8 @@ Para la gestión del código fuente se ha hecho uso de Git y GitHub de la siguie
 
 * Título: Lo más descriptivo posible.
 * Cuerpo del commit: Se describirá de forma más detalla el commit.
-* Pie del commit: Indicará la issue a la que hace referencia de la forma:  Closes  ó  Refers #número_issue
+* Pie del commit: Indicará la issue a la que hace referencia de la forma:
+    * Closes / Refers #número_issue
 
 # 10. Gestión de la construcción e integración continua
 
