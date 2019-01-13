@@ -18,7 +18,7 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 0. Ejercicio de propuesta de cambio
 0. Conclusiones y trabajo futuro
 
-# 0. Decide-Europa-Censo
+# 1. Decide-Europa-Censo
 
 ## Grupo 1 (Mañana)
 
