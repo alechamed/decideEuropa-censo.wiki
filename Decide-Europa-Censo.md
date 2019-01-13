@@ -51,7 +51,7 @@ Los cambios explícitos que se han desarrollado para la aplicación son:
 # 5. Planificación del proyecto
 La distribución de las tareas realizadas por cada miembro del grupo para los cambios descritos anteriormente son:
 
-* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, TAL TAL TAL lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó e implementó el código y las vistas, TAL TAL TAL lo revisó y lo marcó como HECHO. La pruebas unitarias las hizo TAL TAL TAL.
+* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, Julián lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó. El código restante de reutilización de censo en distintos niveles fue implementado por Francisco, Guillermo y Antonio.
 
 ## 5.1 Diario del grupo
 La documentación del seguimiento del grupo ha sido redactada y subida en un pdf al cual puedes acceder mediante este enlace: 
@@ -73,6 +73,7 @@ Para poner en marcha Decide en la maquina tan sólo debes abrir un terminal y ej
 sudo su root
 asd
 cd decideEuropa-censo/decide
+pip3 install requeriments.txt -t 
 python3 manage.py runserver
 ```
 
@@ -174,6 +175,7 @@ Para la gestión del código fuente se ha hecho uso de Git y GitHub de la siguie
 # 11. Gestión de liberaciones, despliegue y entregas
 
 # 12. Mapa de herramientas
+Las herramientas necesarias y utilizadas para el proyecto ya vienen descritas en la descripción del entorno de Decide.
 
 # 13. Ejercicio de propuesta de cambio
 
