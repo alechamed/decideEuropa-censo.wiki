@@ -4,21 +4,21 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 
 # Índice
 1. Datos del equipo y el proyecto
-2. Resumen
-3. Introducción y contexto
-4. Descripción del sistema
-5. Planificación del proyecto
-6. Entorno de desarrollo
-7. Gestión de incidencias
-8. Gestión de depuración
-9. Gestión del código fuente
-10. Gestión de la construcción e integración continua
-11. Gestión de liberaciones, despliegue y entregas
-12. Mapa de herramientas
-13. Ejercicio de propuesta de cambio
-14. Conclusiones y trabajo futuro
+0. Resumen
+0. Introducción y contexto
+0. Descripción del sistema
+0. Planificación del proyecto
+0. Entorno de desarrollo
+0. Gestión de incidencias
+0. Gestión de depuración
+0. Gestión del código fuente
+0. Gestión de la construcción e integración continua
+0. Gestión de liberaciones, despliegue y entregas
+0. Mapa de herramientas
+0. Ejercicio de propuesta de cambio
+0. Conclusiones y trabajo futuro
 
-# 1. Decide-Europa-Censo
+# 0. Decide-Europa-Censo
 
 ## Grupo 1 (Mañana)
 
@@ -35,29 +35,29 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 ## 1.4 Enlaces de interés
 
 
-# 2. Resumen
+# 0. Resumen
 El trabajo realizado en Decide Europa Censo es la gestión del censo, que es básicamente la gente que puede votar en una votación a través de la aplicación. Dos de las mejoras que se han implementado es la importación y exportación de censo a través de hojas de cálculo, ya que el método original era bastante burdo (se debían meter uno a uno en un formulario). Con esta solución se podrá gestionar cualquier volumen de censo rápidamente. Otra mejora es un sistema de filtrado que se hace para los usuarios.
 
-# 3. Introducción y contexto
+# 0. Introducción y contexto
 Como previamente ha sido comunicado, el proyecto elegido ha sido la parte de Censo de Decide. El contexto en el que se desarrolla dicho proyecto es sobre una máquina virtual con Ubuntu instalada en los ordenadores de todos los miembros. Más adelante se explicará todo lo necesario sobre dicha máquina virtual.
 
-# 4. Descripción del sistema
+# 0. Descripción del sistema
 El sistema funciona a través de DJango en una base de datos PostgreSQL. El código está almacenado en Github en un fork de la aplicación original. Hemos desarrollado una metodología de trabajo en Github que se describirá en subsiguientes apartados. En nuestro caso trabajamos en una maquina virtual de Ubuntu que ya tiene preintalado todo lo necesario para empezar.
 
 Los cambios explícitos que se han desarrollado para la aplicación son:
 * Exportación de censo en Excel
 * Importación de censo desde Excel
 
-# 5. Planificación del proyecto
+# 0. Planificación del proyecto
 La distribución de las tareas realizadas por cada miembro del grupo para los cambios descritos anteriormente son:
 
 * Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, Julián lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó. El código restante de reutilización de censo en distintos niveles fue implementado por Francisco, Guillermo y Antonio.
 
-## 5.1 Diario del grupo
+## 0.1 Diario del grupo
 La documentación del seguimiento del grupo ha sido redactada y subida en un pdf al cual puedes acceder mediante este enlace: 
 https://github.com/alechamed/decideEuropa-censo/blob/DiarioDeEquipo/DecideEuropa-Censo_G1_-_Diario_de_grupo.pdf
 
-# 6. Entorno de desarrollo
+# 0. Entorno de desarrollo
 Se ha trabajado con un entorno aislado para minimizar posibles trabas con el sistema operativo de cada uno. Nuestro entorno es una máquina virtual de Ubuntu v18.04 que puede ejecutarse con el programa Open-Source: Oracle VM VirtualBox (la última versión).
 
 * Descargar e instalar  VirtualBox: https://www.virtualbox.org/wiki/Downloads
@@ -83,7 +83,7 @@ https://github.com/wadobo/decide/wiki/Como-funciona-Decide
 ## 6.2. Preparando el entorno para desarrollar la aplicación
 Abriendo la aplicación Liclipse, tan sólo tienes que importar un nuevo proyecto desde este Github usando la rama específica de la funcionalidad que vayas a implementar.
 
-# 7. Gestión de incidencias
+# 0. Gestión de incidencias
 Para la gestión de incidencias de nuestro proyecto vamos a utilizar la herramienta de gestión de incidencias que nos ofrece GitHub (Issues), ya que también va a ser nuestro gestor de código y nos resultará más cómodo de utilizar, además podemos visualizar en qué commit se solucionó cada incidencia añadiendo a la descripción del commit el número de la incidencia que se soluciona.
 Cuando se cree una incidencia interna, el miembro del grupo deberá añadir:
 * Título: lo más descriptivo posible.
@@ -142,7 +142,7 @@ Las issues marcadas como Wontfixed se quedarán en la columna de 'En espera/con 
 
 Una vez revisada la issue se pasará al estado Verified y a la columna Hecho.
 
-# 8. Gestión de depuración
+# 0. Gestión de depuración
 Usaremos para el desarrollo de código del proyecto un editor de texto que abriremos a partir del terminar y ejecutar el comando:
 ```
 open gedit
@@ -150,7 +150,7 @@ open gedit
 Una vez guardamos un archivo con extensión como .py o .html, el programa lo reconocerá y 
 mostrara el código compilado de forma que se verán los errores de código a depurar. De forma individual, cada uno se ocupara de depurar el código de la funcionalidad del trabajo que esté implementando o mejorando.
 
-# 9. Gestión del código fuente
+# 0. Gestión del código fuente
 Para la gestión del código fuente se ha hecho uso de Git y GitHub de la siguiente forma:
 * Formato de Commits: Se realizarán commits cuando se aporte algún contenido al proyecto, referente a una Issue. Los commits tendrán la esta forma:
 
@@ -170,13 +170,12 @@ Para la gestión del código fuente se ha hecho uso de Git y GitHub de la siguie
 * Pie del commit: Indicará la issue a la que hace referencia de la forma:
     * Closes / Refers #número_issue
 
-# 10. Gestión de la construcción e integración continua
+# 0. Gestión de la construcción e integración continua
 
-# 11. Gestión de liberaciones, despliegue y entregas
+# 0. Gestión de liberaciones, despliegue y entregas
 
-# 12. Mapa de herramientas
+# 0. Mapa de herramientas
 Las herramientas necesarias y utilizadas para el proyecto ya vienen descritas en la descripción del entorno de Decide.
 
-# 13. Ejercicio de propuesta de cambio
-
-# 14. Conclusiones y trabajo futuro
+# 0. Conclusiones y trabajo futuro
+Nuestra conclusión es que hemos aprendido que Django es una manera relativamente fácil de crear sistemas. Hemos aprendido a manejarnos de forma muy básica con él. Como futuras mejoras a añadir se podrían enlazar el censo con los usuarios, de forma que en vez de ser un id que se corresponde con el id de los votantes, sea directamente una clave foránea.
