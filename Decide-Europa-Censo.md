@@ -4,19 +4,19 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 
 # Índice
 1. Datos del equipo y el proyecto
-0. Resumen
-0. Introducción y contexto
-0. Descripción del sistema
-0. Planificación del proyecto
-0. Entorno de desarrollo
-0. Gestión de incidencias
-0. Gestión de depuración
-0. Gestión del código fuente
-0. Gestión de la construcción e integración continua
-0. Gestión de liberaciones, despliegue y entregas
-0. Mapa de herramientas
-0. Ejercicio de propuesta de cambio
-0. Conclusiones y trabajo futuro
+2. Resumen
+3. Introducción y contexto
+4. Descripción del sistema
+5. Planificación del proyecto
+6. Entorno de desarrollo
+7. Gestión de incidencias
+8. Gestión de depuración
+9. Gestión del código fuente
+10. Gestión de la construcción e integración continua
+11. Gestión de liberaciones, despliegue y entregas
+12. Mapa de herramientas
+13. Ejercicio de propuesta de cambio
+14. Conclusiones y trabajo futuro
 
 # 1. Decide-Europa-Censo
 
@@ -143,6 +143,23 @@ Una vez revisada la issue se pasará al estado Verified y a la columna Hecho.
 # 8. Gestión de depuración
 
 # 9. Gestión del código fuente
+Para la gestión del código fuente se ha hecho uso de Git y GitHub de la siguiente forma:
+* Formato de Commits: Se realizarán commits cuando se aporte algún contenido al proyecto, referente a una Issue. Los commits tendrán la esta forma:
+
+    <Tipo>:<Título del commit>
+    
+    <Cuerpo del commit>
+
+    <Pie del commit>
+
+*<Tipo>: Puede tomar los siguientes valores:
+    *New
+    *Update
+    *Delete
+
+*<Título>: Lo más descriptivo posible.
+*<Cuerpo del commit>: Se describirá de forma más detalla el commit.
+*<Pie del commit>: Indicará la issue a la que hace referencia de la forma:  Closes  ó  Refers #número_issue
 
 # 10. Gestión de la construcción e integración continua
 
