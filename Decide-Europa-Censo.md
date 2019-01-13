@@ -54,7 +54,7 @@ La distribución de las tareas realizadas por cada miembro del grupo para los ca
 * Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, TAL TAL TAL lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó e implementó el código y las vistas, TAL TAL TAL lo revisó y lo marcó como HECHO. La pruebas unitarias las hizo TAL TAL TAL.
 
 ## 5.1 Diario del grupo
-TAL TAL TAL Poner reuniones que se han tenido
+La documentación del seguimiento del grupo ha sido redactada y subida en un pdf al cual puedes acceder mediante este link 
 
 # 6. Entorno de desarrollo
 Se ha trabajado con un entorno aislado para minimizar posibles trabas con el sistema operativo de cada uno. Nuestro entorno es una máquina virtual de Ubuntu v18.04 que puede ejecutarse con el programa Open-Source: Oracle VM VirtualBox (la última versión).
