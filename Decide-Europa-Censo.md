@@ -33,7 +33,7 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 * Vidal Pérez, Antonio: 5
 
 ## 1.4 Enlaces de interés
-* TAL TAL TAL
+
 
 # 2. Resumen
 El trabajo realizado en Decide Europa Censo es la gestión del censo, que es básicamente la gente que puede votar en una votación a través de la aplicación. Dos de las mejoras que se han implementado es la importación y exportación de censo a través de hojas de cálculo, ya que el método original era bastante burdo (se debían meter uno a uno en un formulario). Con esta solución se podrá gestionar cualquier volumen de censo rápidamente. Otra mejora es un sistema de filtrado que se hace para los usuarios.
