@@ -55,6 +55,7 @@ La distribución de las tareas realizadas por cada miembro del grupo para los ca
 
 ## 5.1 Diario del grupo
 La documentación del seguimiento del grupo ha sido redactada y subida en un pdf al cual puedes acceder mediante este enlace: 
+https://github.com/alechamed/decideEuropa-censo/blob/DiarioDeEquipo/DecideEuropa-Censo_G1_-_Diario_de_grupo.pdf
 
 # 6. Entorno de desarrollo
 Se ha trabajado con un entorno aislado para minimizar posibles trabas con el sistema operativo de cada uno. Nuestro entorno es una máquina virtual de Ubuntu v18.04 que puede ejecutarse con el programa Open-Source: Oracle VM VirtualBox (la última versión).
@@ -118,7 +119,7 @@ Cada Issue será situado en un proyecto interno al repositorio, siendo actualiza
 
 Todos los miembros podrán abrir una issue cuando vean un error, quieran añadir una nueva funcionalidad o una mejora, y su estado por defecto será New. Si la issue hace referencia a algún problema y se conoce quién es el responsable se asignará a ese responsable automáticamente, y en la descripción de la issue se mencionará al responsable mediante @usuario.
 
-Si no hay responsable se queda sin asignar, se hace una mención a todos los miembros y se llega a un consenso. Una vez consensuado, se asigna./
+Si no hay responsable se queda sin asignar, se hace una mención a todos los miembros y se llega a un consenso. Una vez consensuado, se asigna.
 
 Una vez que una issue esté asignada, si esa persona no la puede resolver se le asignará a otra persona. Si esta última persona tampoco la puede resolver, el equipo evaluará qué hacer con la issue.
 
