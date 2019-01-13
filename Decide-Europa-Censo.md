@@ -15,7 +15,6 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 0. Gestión de la construcción e integración continua
 0. Gestión de liberaciones, despliegue y entregas
 0. Mapa de herramientas
-0. Ejercicio de propuesta de cambio
 0. Conclusiones y trabajo futuro
 
 # 1. Decide-Europa-Censo
@@ -171,8 +170,10 @@ Para la gestión del código fuente se ha hecho uso de Git y GitHub de la siguie
     * Closes / Refers #número_issue
 
 # 10. Gestión de la construcción e integración continua
+El proceso que se usa para la integración continua es sincronizar nuestro proyecto de Github a través de Travis, que pasará los tests y si no hay problemas con estos tests, se sincronizará con Heroku para poder visualizar los cambios en un servidor no local.
 
 # 11. Gestión de liberaciones, despliegue y entregas
+Debido a que solo va a haber una entrega no hay un ciclo de entregas definido, tan solo se han ido acometiendo mejoras hasta el fin del plazo. 
 
 # 12. Mapa de herramientas
 Las herramientas necesarias y utilizadas para el proyecto ya vienen descritas en la descripción del entorno de Decide.
