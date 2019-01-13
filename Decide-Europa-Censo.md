@@ -142,6 +142,9 @@ Las issues marcadas como Wontfixed se quedarán en la columna de 'En espera/con 
 Una vez revisada la issue se pasará al estado Verified y a la columna Hecho.
 
 # 8. Gestión de depuración
+Se usará el comando de consola open gedit  para abrir un editor de texto, el cual usaremos para el desarrollo 
+de código del proyecto. Una vez guardamos un archivo con extensión como .py o .html, el programa lo reconocerá y 
+mostrara el código compilado de forma que se verán los errores de código a depurar. De forma individual, cada uno se ocupara de depurar el código de la funcionalidad del trabajo que esté implementando o mejorando.
 
 # 9. Gestión del código fuente
 Para la gestión del código fuente se ha hecho uso de Git y GitHub de la siguiente forma:
