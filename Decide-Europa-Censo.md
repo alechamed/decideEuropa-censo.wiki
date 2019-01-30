@@ -44,13 +44,17 @@ Como previamente ha sido comunicado, el proyecto elegido ha sido la parte de Cen
 El sistema funciona a través de DJango en una base de datos PostgreSQL. El código está almacenado en Github en un fork de la aplicación original. Hemos desarrollado una metodología de trabajo en Github que se describirá en subsiguientes apartados. En nuestro caso trabajamos en una maquina virtual de Ubuntu que ya tiene preintalado todo lo necesario para empezar.
 
 Los cambios explícitos que se han desarrollado para la aplicación son:
-* Exportación de censo en Excel
-* Importación de censo desde Excel
+* Modificado Frontend de administración de censo
+* Reutilización de censo entre diferentes votaciones
+* Filtros para el censo
+* Importación de censo desde excel
+* Importación de censo de LDAP
+* Exportación de censo
 
 # 5. Planificación del proyecto
 La distribución de las tareas realizadas por cada miembro del grupo para los cambios descritos anteriormente son:
 
-* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, Julián lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó y realizó el filtro de usuarios que hay en censo. El código restante de reutilización de censo en distintos niveles fue implementado por Francisco, Guillermo y Antonio.
+* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, Julián lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó y realizó el filtro de usuarios que hay en censo. El código restante de reutilización de censo en distintos niveles fue implementado por Francisco, Guillermo y Antonio. Alejandro y Antonio se centraron en investigación y desarrollo de importación del censo desde LDAP. Guillermo y Francisco modificaron la vista del panel de administración del censo. Jesús desarrolló los filttros para el censo.
 
 Por lo tanto a contiuación se definen los mantenedores de cada parte de código y los roles de cada uno de los intengrantes del grupo:
 
