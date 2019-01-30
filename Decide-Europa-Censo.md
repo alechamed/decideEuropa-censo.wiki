@@ -58,12 +58,12 @@ La distribución de las tareas realizadas por cada miembro del grupo para los ca
 
 Por lo tanto a contiuación se definen los mantenedores de cada parte de código y los roles de cada uno de los intengrantes del grupo:
 
-* Casal Caro, Guillermo--> Proyect Manager, mantiene el orden del grupo
-* Chaves Medina, Alejandro--> Gestor de configuración, mantiene la parte de import y export
-* López Jiménez, Julián--> Issues manager, mantiene la parte de los test
-* Ordóñez Medina, Francisco Javier--> Programador, mantiene la parte correspondiente a usuarios en censo
-* Torres Mateo, Jesús--> Programador, mantiene la parte de filtrado y FrontEnd
-* Vidal Pérez, Antonio--> Programador, mantiene la parte de LDAP
+* Casal Caro, Guillermo: Proyect Manager, mantiene el orden del grupo
+* Chaves Medina, Alejandro: Gestor de configuración, mantiene la parte de import y export
+* López Jiménez, Julián: Issue manager, mantiene la parte de los test
+* Ordóñez Medina, Francisco Javier: Programador, mantiene la parte correspondiente a usuarios en censo
+* Torres Mateo, Jesús: Programador, mantiene la parte de filtrado y FrontEnd
+* Vidal Pérez, Antonio: Programador, mantiene la parte de LDAP
 
 
 ## 5.1 Diario del grupo
