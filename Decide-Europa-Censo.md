@@ -50,7 +50,17 @@ Los cambios explícitos que se han desarrollado para la aplicación son:
 # 5. Planificación del proyecto
 La distribución de las tareas realizadas por cada miembro del grupo para los cambios descritos anteriormente son:
 
-* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, Julián lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó. El código restante de reutilización de censo en distintos niveles fue implementado por Francisco, Guillermo y Antonio.
+* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, Julián lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó y realizó el filtro de usuarios que hay en censo. El código restante de reutilización de censo en distintos niveles fue implementado por Francisco, Guillermo y Antonio.
+
+Por lo tanto a contiuación se definen los mantenedores de cada parte de código y los roles de cada uno de los intengrantes del grupo:
+
+* Casal Caro, Guillermo--> Proyect Manager, mantiene el orden del grupo
+* Chaves Medina, Alejandro--> Gestor de configuración, mantiene la parte de import y export
+* López Jiménez, Julián--> Issues manager, mantiene la parte de los test
+* Ordóñez Medina, Francisco Javier--> Programador, mantiene la parte correspondiente a usuarios en censo
+* Torres Mateo, Jesús--> Programador, mantiene la parte de filtrado y FrontEnd
+* Vidal Pérez, Antonio--> Programador, mantiene la parte de LDAP
+
 
 ## 5.1 Diario del grupo
 La documentación del seguimiento del grupo ha sido redactada y subida en un pdf al cual puedes acceder mediante este enlace: 
@@ -125,21 +135,21 @@ Una vez que una issue esté asignada, si esa persona no la puede resolver se le 
 
 Una vez que la issue haya sido solventada por la persona asignada será revisada al menos por otras dos personas distintas para que el cambio sea aceptado.
 
-Una issue se aceptará después de evaluar  el responsable esté asignado, que tenga temática, tipo y la prioridad. De esto se encargará Julián López Jiménez como mínimo.
+Una issue se aceptará después de evaluar  el responsable esté asignado, que tenga temática, tipo y la prioridad. De esto se encargará Julián López Jiménez como mínimo, el cuál es el Issues manager.
 
-Una vez marcada como Accepted, vemos si hay alguna otra duplicada.
+Una vez marcada como "Accepted", vemos si hay alguna otra duplicada.
 
-Se marcará como Started una vez que el que la tenga asignada la empiece a trabajar.
+Se marcará como "Started" una vez que el que la tenga asignada la empiece a trabajar.
 
-Se marcará como Fixed cuando el que tenga esa issue asignada la haya probado y considere resuelto el problema. 
+Se marcará como "Fixed" cuando el que tenga esa issue asignada la haya probado y considere resuelto el problema. 
 
-Entonces, en el Project se cambiará de la columna 'En progreso' a 'Revisión'. En 'To Do' van a es estar las issues marcadas como New y Accepted. En  'En progreso' ó en 'En espera/con problemas' van a estar las marcadas como Started.
+Entonces, en el Project se cambiará de la columna 'En progreso' a 'Revisión'. En 'To Do' van a es estar las issues marcadas como "New" y "Accepted". En  'En progreso' ó en 'En espera/con problemas' van a estar las marcadas como "Started".
 
 Cuando una issue pase a estado Fixed se reasignará a otro compañero para que la revise. Una vez asignada esta issue pasará a la columna En revisión.
 
-Las issues marcadas como Wontfixed se quedarán en la columna de 'En espera/con problemas'. Lo marcará así la segunda que persona que no pueda resolver el problema, y lo pasará a la columna hecho.
+Las issues marcadas como "Wontfixed" se quedarán en la columna de 'En espera/con problemas'. Lo marcará así la segunda que persona que no pueda resolver el problema, y lo pasará a la columna hecho.
 
-Una vez revisada la issue se pasará al estado Verified y a la columna Hecho.
+Una vez revisada la issue por minimo 2 miembros más del equipo ajenos a los cambios que se han realizado, se pasará al estado "Verified" y a la columna Hecho.
 
 # 8. Gestión de depuración
 Usaremos para el desarrollo de código del proyecto un editor de texto que abriremos a partir del terminar y ejecutar el comando:
