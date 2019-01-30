@@ -21,7 +21,7 @@ Aquí estará toda nuestra política de trabajo y como empezar a trabajar con no
 
 ## Grupo 1 (Mañana)
 
-## 1.2 ID de opera: 127
+## 1.2 ID de opera: 119
 
 ## 1.3 Miembros del grupo:
 * Casal Caro, Guillermo: 5
