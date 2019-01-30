@@ -46,7 +46,6 @@ El sistema funciona a través de DJango en una base de datos PostgreSQL. El cód
 Los cambios explícitos que se han desarrollado para la aplicación son:
 * Modificado Frontend de administración de censo
 * Reutilización de censo entre diferentes votaciones
-* Filtros para el censo
 * Importación de censo desde excel
 * Importación de censo de LDAP
 * Exportación de censo
@@ -54,7 +53,7 @@ Los cambios explícitos que se han desarrollado para la aplicación son:
 # 5. Planificación del proyecto
 La distribución de las tareas realizadas por cada miembro del grupo para los cambios descritos anteriormente son:
 
-* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, Julián lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó y realizó el filtro de usuarios que hay en censo. El código restante de reutilización de censo en distintos niveles fue implementado por Francisco, Guillermo y Antonio. Alejandro y Antonio se centraron en investigación y desarrollo de importación del censo desde LDAP. Guillermo y Francisco modificaron la vista del panel de administración del censo. Jesús desarrolló los filttros para el censo.
+* Lo primero que se implementó fueron la importación/exportación del censo en Excel, para lo cual Alejandro se documentó e implementó el código y las vistas, Julián lo revisó y lo marcó como HECHO. Las pruebas unitarias las hicieron Julián y Francisco. Para la siguiente mejora del filtrado, Jesús se documentó y realizó el filtro de usuarios que hay en censo. El código restante de reutilización de censo en distintos niveles fue implementado por Francisco, Guillermo y Antonio. Alejandro y Antonio se centraron en investigación y desarrollo de importación del censo desde LDAP. Guillermo y Francisco modificaron la vista del panel de administración del censo.
 
 Por lo tanto a contiuación se definen los mantenedores de cada parte de código y los roles de cada uno de los intengrantes del grupo:
 
